@@ -1,3 +1,5 @@
+
+
 # Amazfit GTS watchface edit bundle
 
 Tools for editing watchfaces are all over the place.
@@ -116,7 +118,7 @@ You can select older version of node to keep the size low as the scripts are usi
 
 And you are ready to go.
 
-If you want watchfaceEditor you can grab it from here: https://github.com/chm-dev/watchfaceEditor or clone this repository with with submodule:
+If you want watchfaceEditor you can grab it from here: https://github.com/chm-dev/watchfaceEditor or clone this repository with submodule:
 
 ```powershell
 $ git clone --recurse-submodules https://github.com/chm-dev/GTS-watchface-bundle.git
